@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alok ❤️ Neha | 2 Years of Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #ff4d6d;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #200010, black);
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #ffb3c6;
+}
+
+/* COUNTER */
+.counter {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.time-box {
+    background: rgba(255, 0, 70, 0.1);
+    border: 1px solid #ff4d6d;
+    border-radius: 15px;
+    padding: 20px;
+    width: 120px;
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.3);
+}
+
+.time-box span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #ff4d6d;
+}
+
+.time-box small {
+    color: #ffccd5;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-family: 'Great Vibes', cursive;
+}
+
+/* LOVE LETTER */
+.love-letter {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 182, 193, 0.08);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 77, 109, 0.25);
+    line-height: 1.8;
+    color: #ffe5ec;
+    text-align: left;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.photo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #ff4d6d;
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.4);
+    transition: transform 0.4s ease;
+}
+
+.photo:hover img {
+    transform: scale(1.05);
+}
+
+/* HEART ANIMATION */
+.heart {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.2rem;
+    opacity: 0;
+    pointer-events: none;
+    filter: drop-shadow(0 0 10px #ff4d6d)
+            drop-shadow(0 0 20px #ff85a1);
+    animation: floatHeart 1.8s ease-in-out infinite;
+}
+
+.photo:hover .heart {
+    opacity: 1;
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translate(-50%, 0) scale(0.8);
+        opacity: 0;
+    }
+    30% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -80px) scale(1.3);
+        opacity: 0;
+    }
+}
+
+/* FOOTER */
+footer {
+    padding: 30px;
+    font-size: 0.9rem;
+    color: #ffb3c6;
+}
+
+@media (max-width: 600px) {
+    .hero h1 { font-size: 2.6rem; }
+    .section-title { font-size: 2rem; }
+}
+.floating-hearts {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.floating-hearts span {
+    position: absolute;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp linear infinite;
+    color: #ff4d6d;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 10px #ff85a1);
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(0.8);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) scale(1.3);
+        opacity: 0;
+    }
+}
+#stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at top, #150008, #000);
+}
+/* Beat glow animation */
+.beat-glow {
+    animation: beatGlow 0.6s ease-in-out;
+}
+
+@keyframes beatGlow {
+    0% {
+        box-shadow: 0 0 10px rgba(255, 77, 109, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(255, 77, 109, 0.9),
+                    0 0 45px rgba(255, 133, 161, 0.6);
+    }
+    100% {
+        box-shadow: 0 0 10px rgba(255, 77, 109, 0.3);
+    }
+}
+/* Scroll reveal effect */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 2.2s ease, transform 2.2s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Photo scroll reveal */
+.reveal-photo {
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal-photo.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+/* Promise section */
+.promise-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.promise-text {
+    font-size: 1.3rem;
+    line-height: 1.9;
+    color: #ffe5ec;
+    margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+<canvas id="stars"></canvas>
+<div class="floating-hearts"></div>
+
+
+<section class="hero">
+    <h1>Alok ❤️ Neha</h1>
+    <p>Celebrating 2 Years of Love</p>
+    <p style="margin-top:20px; font-size:0.9rem;">Tap anywhere to feel our heartbeat ❤️</p>
+
+    <h2 style="margin-top:40px;">The time we have been together</h2>
+
+    <div class="counter">
+        <div class="time-box"><span id="days">0</span><small>Days</small></div>
+        <div class="time-box"><span id="hours">0</span><small>Hours</small></div>
+        <div class="time-box"><span id="minutes">0</span><small>Minutes</small></div>
+        <div class="time-box"><span id="seconds">0</span><small>Seconds</small></div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">A Letter From My Heart 💌</h2>
+    <div class="love-letter reveal">
+       <p>
+        I know I am not a good person and I'll never be able to be the guy you always wanted but I am sure that I always gave my best to keep you happy, to take care of yours as much as I could and always to protect you as much I was able to but I don't know why I was always too much always did too much to hurt you I never understood the limit and that's why I ruin everything, I am making this to come against everything I did that always ended up hurting you.
+        <br><br>
+        I have always loved you and I'll always keep loving you, you always made me fall in love with you and the love you gave me everything was very special to me, the care everythingggggggggg was very very veryyyyyyyy special to me I don't think I deserve all of it but thank you that you thought me to be the person who deserves all this.
+        <br><br>
+        I never thought to find a girl so beautiful both by appearance, mind and heart. You are truly the purest girl I could ever find in this world.
+        <br><br>
+        I promise to love you till my life ends and always take care of you I am sorry again for my deeds and I'll always be. I will never forget what I've done to you, but I'll surely try to do something better in return to what I've done so that it cancels out with the bad part.
+        <br><br>
+        We came almost to breaking apart and again came back I guess it is the sign that we are made for each other and no one can ever make us break apart.
+        <br><br>
+        Everything we have done together no matter if it was a small gesture of love to the largest thing we did together everything was truly the memory of my life, I can never forget any of it for sure our first hug the most special one that walk across the road before your English tuitions everything was very very special to me and I am sure it is for you too.
+        <br><br>
+        At last I just want to say please take care of yourself there might be times I'll not be with you or anything can happen at such times you have to take care of yourself on my behalf being me you have to take care of yourself and your family and have to stand strong when remembering my words.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Memories 📸</h2>
+    <div class="gallery">
+        <div class="photo reveal-photo"><img src="IMG_20240930_122604_408.jpg"><span class="heart">❤️</span></div>
+        <div class="photo reveal-photo"><img src="IMG_20240930_123026_875.jpg"><span class="heart">❤️</span></div>
+        <div class="photo reveal-photo"><img src="IMG_20241020_131802_012.jpg"><span class="heart">❤️</span></div>
+        <div class="photo reveal-photo"><img src="IMG_20241020_131806_092.jpg"><span class="heart">❤️</span></div>
+        <div class="photo reveal-photo"><img src="IMG_20241114_132627.jpg"><span class="heart">❤️</span></div>
+        <div class="photo reveal-photo"><img src="IMG_20241114_133353.jpg"><span class="heart">❤️</span></div>
+	<div class="photo reveal-photo"><img src="1747703072020.jpg"><span class="heart">❤️</span></div>
+	<div class="photo reveal-photo"><img src="1747703681842.jpg"><span class="heart">❤️</span></div>
+
+        <div class="photo"><img src="WhatsApp Image 2025-09-30 at 19.14.33_9163ce3e.jpg"><span class="heart">❤️</span></div>
+        <div class="photo"><img src="WhatsApp Image 2025-09-30 at 19.15.00_2d629e93.jpg"><span class="heart">❤️</span></div>
+    </div>
+</section>
+<section class="promise-section reveal">
+    <h2 class="section-title">My Promise To You 💖</h2>
+    <p class="promise-text">
+        No matter where life takes us,<br>
+        no matter how hard the days become,<br><br>
+
+        my heart will always choose you.<br><br>
+
+        In every lifetime,<br>
+        in every version of me,<br>
+        it will always be you Dumbo ❤️
+    </p>
+</section>
+
+<footer>Made with ❤️ by Alok, for Neha</footer>
+
+<audio id="bgMusic" src="song.mp3" loop></audio>
+
+<script>
+const music = document.getElementById("bgMusic");
+let started = false;
+
+// Fade-in music
+function fadeInMusic() {
+    music.volume = 0;
+    music.play();
+    let v = 0;
+    const fade = setInterval(() => {
+        if (v < 1) {
+            v += 0.02;
+            music.volume = v;
+        } else clearInterval(fade);
+    }, 100);
+}
+
+// Start on first click
+document.addEventListener("click", () => {
+    if (!started) {
+        fadeInMusic();
+        startHeartBeat();
+        started = true;
+    }
+}, { once: true });
+
+// Heartbeat sync
+function startHeartBeat() {
+    const hearts = document.querySelectorAll(".heart");
+    setInterval(() => {
+        if (!music.paused) {
+            hearts.forEach(h => {
+                h.style.transform += " scale(1.15)";
+                setTimeout(() => {
+                    h.style.transform = h.style.transform.replace(" scale(1.15)", "");
+                }, 150);
+            });
+        }
+    }, 600);
+}
+
+// Counter
+const startDate = new Date("2024-01-02T21:18:00");
+function updateCounter() {
+    const now = new Date();
+    const diff = now - startDate;
+    document.getElementById("days").innerText = Math.floor(diff / 86400000);
+    document.getElementById("hours").innerText = Math.floor(diff / 3600000) % 24;
+    document.getElementById("minutes").innerText = Math.floor(diff / 60000) % 60;
+    document.getElementById("seconds").innerText = Math.floor(diff / 1000) % 60;
+}
+setInterval(updateCounter, 1000);
+updateCounter();
+</script>
+<script>
+const heartContainer = document.querySelector(".floating-hearts");
+
+function createHeart() {
+    const heart = document.createElement("span");
+    heart.innerText = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    heart.style.animationDuration = Math.random() * 5 + 5 + "s";
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+<script>
+const canvas = document.getElementById("stars");
+const ctx = canvas.getContext("2d");
+
+let w, h;
+function resize() {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener("resize", resize);
+
+const stars = Array.from({ length: 120 }, () => ({
+    x: Math.random() * w,
+    y: Math.random() * h,
+    r: Math.random() * 1.5 + 0.3,
+    a: Math.random(),
+    s: Math.random() * 0.02 + 0.005
+}));
+
+function drawStars() {
+    ctx.clearRect(0, 0, w, h);
+    stars.forEach(star => {
+        star.a += star.s;
+        if (star.a <= 0 || star.a >= 1) star.s *= -1;
+
+        ctx.beginPath();
+        ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 200, 220, ${star.a})`;
+        ctx.fill();
+    });
+    requestAnimationFrame(drawStars);
+}
+
+drawStars();
+</script>
+<script>
+const music = document.getElementById("bgMusic");
+const glowTargets = document.querySelectorAll(
+    ".time-box, .section-title"
+);
+
+function startBeatGlow() {
+    setInterval(() => {
+        if (!music.paused) {
+            glowTargets.forEach(el => {
+                el.classList.add("beat-glow");
+                setTimeout(() => {
+                    el.classList.remove("beat-glow");
+                }, 600);
+            });
+        }
+    }, 600); // heartbeat rhythm
+}
+
+// Start glow when music starts
+document.addEventListener("click", () => {
+    if (!music.paused) return;
+    setTimeout(startBeatGlow, 500);
+}, { once: true });
+</script>
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+    const windowHeight = window.innerHeight;
+    reveals.forEach(el => {
+        const elementTop = el.getBoundingClientRect().top;
+        if (elementTop < windowHeight - 100) {
+            el.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll(); // run once on load
+</script>
+<script>
+const photoReveals = document.querySelectorAll(".reveal-photo");
+
+function revealPhotosOnScroll() {
+    const windowHeight = window.innerHeight;
+
+    photoReveals.forEach(photo => {
+        const top = photo.getBoundingClientRect().top;
+        if (top < windowHeight - 80) {
+            photo.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll", revealPhotosOnScroll);
+revealPhotosOnScroll();
+</script>
+
+</body>
+</html>
